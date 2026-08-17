@@ -1,5 +1,8 @@
 # Digital ECard
 
+![DigitalECard — Sanitized Overview](Screenshots/sanitized/DigitalECard-Sanitized-Overview.png)
+
+
 A digital contact and QR-based sharing solution designed to simplify
 professional contact exchange.
 
